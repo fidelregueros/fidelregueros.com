@@ -34,9 +34,9 @@
     </div>
     <p class="period-note">{{ s.note | escape }}</p>
     <div class="grid">
-{%- for w in site.data.works -%}{%- if w.section == s.section and w.group == blank -%}
-{%- capture alt -%}{%- if w.alt != blank -%}{{ w.alt }}{%- else -%}{{ w.title }}{% if w.medium != blank %}, {{ w.medium | downcase }}{% endif %}{% if w.year != blank %}, {{ w.year }}{% endif %}{%- endif -%}{%- endcapture -%}
-{%- capture img -%}<div class="imgbox"><img src="{{ w.image }}"{% if w.width != blank %} width="{{ w.width }}" height="{{ w.height }}"{% endif %} alt="{{ alt | escape }}"></div>{%- endcapture -%}
+{%- for w in site.data.works -%}{%- assign x_alt = w.alt | default: "" -%}{%- assign x_medium = w.medium | default: "" -%}{%- assign x_year = w.year | default: "" -%}{%- assign x_width = w.width | default: "" -%}{%- assign x_es = w.title_es | default: "" -%}{%- assign x_fr = w.title_fr | default: "" -%}{%- assign x_dim = w.dimensions | default: "" -%}{%- assign x_note = w.caption_note | default: "" -%}{%- assign x_group = w.group | default: "" -%}{%- if w.section == s.section and x_group == "" -%}
+{%- capture alt -%}{%- if x_alt != "" -%}{{ w.alt }}{%- else -%}{{ w.title }}{% if x_medium != "" %}, {{ w.medium | downcase }}{% endif %}{% if x_year != "" %}, {{ w.year }}{% endif %}{%- endif -%}{%- endcapture -%}
+{%- capture img -%}<div class="imgbox"><img src="{{ w.image }}"{% if x_width != "" %} width="{{ w.width }}" height="{{ w.height }}"{% endif %} alt="{{ alt | escape }}"></div>{%- endcapture -%}
 {%- capture subject -%}{{ w.title | append: " Inquiry" | replace: "%", "%25" | replace: " ", "%20" | replace: "&", "%26" | replace: "?", "%3F" | replace: "#", "%23" }}{%- endcapture %}
       <figure class="work">
 {%- if w.inquire %}
@@ -47,8 +47,8 @@
         {{ img }}
 {%- endif %}
         <figcaption>
-          <div class="work-title">{{ w.title | escape }}{% assign has_tr = false %}{% if w.title_es != blank %}{% assign has_tr = true %}{% endif %}{% if w.title_fr != blank %}{% assign has_tr = true %}{% endif %}{% if has_tr %} <span class="work-trans-inline">({% if w.title_es != blank %}ES: {{ w.title_es | escape }}{% endif %}{% if w.title_es != blank %}{% if w.title_fr != blank %} &middot; {% endif %}{% endif %}{% if w.title_fr != blank %}FR: {{ w.title_fr | escape }}{% endif %})</span>{% endif %}</div>
-          <div class="work-meta">{% assign sep = "" %}{% if w.year != blank %}{{ w.year | escape }}{% assign sep = " &middot; " %}{% endif %}{% if w.medium != blank %}{{ sep }}{{ w.medium | escape }}{% assign sep = " &middot; " %}{% endif %}{% if w.dimensions != blank %}{{ sep }}{{ w.dimensions | escape }}{% endif %}</div>
+          <div class="work-title">{{ w.title | escape }}{% assign has_tr = false %}{% if x_es != "" %}{% assign has_tr = true %}{% endif %}{% if x_fr != "" %}{% assign has_tr = true %}{% endif %}{% if has_tr %} <span class="work-trans-inline">({% if x_es != "" %}ES: {{ w.title_es | escape }}{% endif %}{% if x_es != "" %}{% if x_fr != "" %} &middot; {% endif %}{% endif %}{% if x_fr != "" %}FR: {{ w.title_fr | escape }}{% endif %})</span>{% endif %}</div>
+          <div class="work-meta">{% assign sep = "" %}{% if x_year != "" %}{{ w.year | escape }}{% assign sep = " &middot; " %}{% endif %}{% if x_medium != "" %}{{ sep }}{{ w.medium | escape }}{% assign sep = " &middot; " %}{% endif %}{% if x_dim != "" %}{{ sep }}{{ w.dimensions | escape }}{% endif %}</div>
 {%- if w.inquire %}
           <a class="work-cta" href="mailto:fidelregueros@gmail.com?subject={{ subject }}">Inquire</a>
 {%- endif %}
@@ -60,11 +60,11 @@
     <div class="seasons-block">
       <div class="seasons-label">{{ g.label | escape }}</div>
       <div class="seasons-grid">
-{%- for w in site.data.works -%}{%- if w.section == s.section and w.group == g.group -%}
-{%- capture alt -%}{%- if w.alt != blank -%}{{ w.alt }}{%- else -%}{{ w.title }}, {{ g.group | downcase }}{%- endif -%}{%- endcapture %}
+{%- for w in site.data.works -%}{%- assign x_alt = w.alt | default: "" -%}{%- assign x_medium = w.medium | default: "" -%}{%- assign x_year = w.year | default: "" -%}{%- assign x_width = w.width | default: "" -%}{%- assign x_es = w.title_es | default: "" -%}{%- assign x_fr = w.title_fr | default: "" -%}{%- assign x_dim = w.dimensions | default: "" -%}{%- assign x_note = w.caption_note | default: "" -%}{%- assign x_group = w.group | default: "" -%}{%- if w.section == s.section and x_group == g.group -%}
+{%- capture alt -%}{%- if x_alt != "" -%}{{ w.alt }}{%- else -%}{{ w.title }}, {{ g.group | downcase }}{%- endif -%}{%- endcapture %}
         <figure>
-          <div class="imgbox"><img src="{{ w.image }}"{% if w.width != blank %} width="{{ w.width }}" height="{{ w.height }}"{% endif %} alt="{{ alt | escape }}"></div>
-          <figcaption>{{ w.title | escape }}{% assign sep = "" %}{% assign has_tr = false %}{% if w.title_es != blank %}{% assign has_tr = true %}{% endif %}{% if w.title_fr != blank %}{% assign has_tr = true %}{% endif %}{% if w.caption_note != blank %}{% assign has_tr = true %}{% endif %}{% if has_tr %} <span class="cap-trans">{% if w.title_es != blank %}ES: {{ w.title_es | escape }}{% assign sep = " &middot; " %}{% endif %}{% if w.title_fr != blank %}{{ sep }}FR: {{ w.title_fr | escape }}{% assign sep = " &middot; " %}{% endif %}{% if w.caption_note != blank %}{{ sep }}{{ w.caption_note | escape }}{% endif %}</span>{% endif %}</figcaption>
+          <div class="imgbox"><img src="{{ w.image }}"{% if x_width != "" %} width="{{ w.width }}" height="{{ w.height }}"{% endif %} alt="{{ alt | escape }}"></div>
+          <figcaption>{{ w.title | escape }}{% assign sep = "" %}{% assign has_tr = false %}{% if x_es != "" %}{% assign has_tr = true %}{% endif %}{% if x_fr != "" %}{% assign has_tr = true %}{% endif %}{% if x_note != "" %}{% assign has_tr = true %}{% endif %}{% if has_tr %} <span class="cap-trans">{% if x_es != "" %}ES: {{ w.title_es | escape }}{% assign sep = " &middot; " %}{% endif %}{% if x_fr != "" %}{{ sep }}FR: {{ w.title_fr | escape }}{% assign sep = " &middot; " %}{% endif %}{% if x_note != "" %}{{ sep }}{{ w.caption_note | escape }}{% endif %}</span>{% endif %}</figcaption>
         </figure>
 {%- endif -%}{%- endfor %}
       </div>
