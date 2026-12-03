@@ -1,0 +1,1386 @@
+- image: images/bulgaria_313.jpg
+  title: Self Portrait
+  title_es: Autorretrato
+  title_fr: Autoportrait
+  year: "2026"
+  medium: Pencil on paper
+  dimensions: ""
+  section: Bulgaria (2024–2026)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: ""
+  width: "4032"
+  height: "3024"
+- image: images/new_bride.jpg
+  title: The Bride
+  title_es: La Novia
+  title_fr: La Mariée
+  year: ""
+  medium: Ink on paper
+  dimensions: ""
+  section: Bulgaria (2024–2026)
+  group: ""
+  caption_note: ""
+  inquire: true
+  alt: The Bride, ink on paper
+  width: "901"
+  height: "1200"
+- image: images/new_guitar.jpg
+  title: Guitar Study
+  title_es: Estudio de Guitarra
+  title_fr: Étude de Guitare
+  year: ""
+  medium: Pencil, charcoal & gouache on paper
+  dimensions: ""
+  section: Bulgaria (2024–2026)
+  group: ""
+  caption_note: ""
+  inquire: true
+  alt: Guitar Study, mixed media on paper
+  width: "1124"
+  height: "1200"
+- image: images/new_instruments.jpg
+  title: Instruments
+  title_es: Instrumentos
+  title_fr: Instruments
+  year: ""
+  medium: Pencil, charcoal & gouache on canvas
+  dimensions: ""
+  section: Bulgaria (2024–2026)
+  group: ""
+  caption_note: ""
+  inquire: true
+  alt: Instruments, mixed media on canvas
+  width: "1129"
+  height: "1200"
+- image: images/new_rooftops.jpg
+  title: Rooftop Fragments
+  title_es: Fragmentos de Tejados
+  title_fr: Fragments de Toits
+  year: ""
+  medium: Pencil, watercolour & gouache on paper
+  dimensions: ""
+  section: Bulgaria (2024–2026)
+  group: ""
+  caption_note: ""
+  inquire: true
+  alt: Rooftop Fragments, mixed media on paper
+  width: "1200"
+  height: "1103"
+- image: images/new_juggler.jpg
+  title: The Jugglers
+  title_es: Los Malabaristas
+  title_fr: Les Jongleurs
+  year: ""
+  medium: Charcoal, pencil & watercolour on paper
+  dimensions: ""
+  section: Bulgaria (2024–2026)
+  group: ""
+  caption_note: ""
+  inquire: true
+  alt: The Jugglers, mixed media on paper
+  width: "1110"
+  height: "1200"
+- image: images/new_flowers_windowsill.jpg
+  title: Flowers on a Window Sill
+  title_es: Flores en el Alféizar
+  title_fr: Fleurs sur le Rebord de la Fenêtre
+  year: ""
+  medium: Oil, pencil & charcoal on paper
+  dimensions: ""
+  section: Bulgaria (2024–2026)
+  group: ""
+  caption_note: ""
+  inquire: true
+  alt: Flowers on a Window Sill, mixed media on paper
+  width: "1184"
+  height: "1200"
+- image: images/new_stilllife_flowers1.jpg
+  title: Still Life with Calla Lilies
+  title_es: Naturaleza Muerta con Calas
+  title_fr: Nature Morte aux Arums
+  year: ""
+  medium: Oil & pastel on paper
+  dimensions: ""
+  section: Bulgaria (2024–2026)
+  group: ""
+  caption_note: ""
+  inquire: true
+  alt: Still Life with Calla Lilies, oil and pastel on paper
+  width: "745"
+  height: "1200"
+- image: images/new_family_portraits.jpg
+  title: Family Portraits
+  title_es: Retratos Familiares
+  title_fr: Portraits de Famille
+  year: ""
+  medium: Oil & pastel on paper
+  dimensions: ""
+  section: Bulgaria (2024–2026)
+  group: ""
+  caption_note: ""
+  inquire: true
+  alt: Family Portraits, oil and pastel on paper
+  width: "969"
+  height: "1200"
+- image: images/new_stilllife_fruit.jpg
+  title: Still Life with Fruit and Teapot
+  title_es: Naturaleza Muerta con Fruta y Tetera
+  title_fr: Nature Morte avec Fruits et Théière
+  year: ""
+  medium: Charcoal & pastel on paper
+  dimensions: ""
+  section: Bulgaria (2024–2026)
+  group: ""
+  caption_note: ""
+  inquire: true
+  alt: Still Life with Fruit and Teapot, charcoal and pastel on paper
+  width: "800"
+  height: "1200"
+- image: images/new_green_chair_ashtray.jpg
+  title: Green Chair with Ashtray
+  title_es: Silla Verde con Cenicero
+  title_fr: Chaise Verte avec Cendrier
+  year: ""
+  medium: Oil pastel on paper
+  dimensions: ""
+  section: Bulgaria (2024–2026)
+  group: ""
+  caption_note: ""
+  inquire: true
+  alt: Green Chair with Ashtray, oil pastel on paper
+  width: "900"
+  height: "1200"
+- image: images/new_green_chair.jpg
+  title: Green Chair
+  title_es: Silla Verde
+  title_fr: Chaise Verte
+  year: ""
+  medium: Oil pastel on paper
+  dimensions: ""
+  section: Bulgaria (2024–2026)
+  group: ""
+  caption_note: ""
+  inquire: true
+  alt: Green Chair, oil pastel on paper
+  width: "999"
+  height: "1174"
+- image: images/sa_flight.jpg
+  title: Internal Flight
+  title_es: Internal Flight (Vuelo Interno)
+  title_fr: Vol Intérieur
+  year: "2011"
+  medium: Ink & pencil on acrylic sheet
+  dimensions: 75 × 60 cm
+  section: South Africa (2010–2019)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Internal Flight (Vuelo Interno), ink and pencil on acrylic sheet, 2011
+  width: "917"
+  height: "1200"
+- image: images/sa_intersection.jpg
+  title: Intersection I
+  title_es: Intersección I
+  title_fr: Intersection I
+  year: "2011"
+  medium: Acrylic & ink on canvas
+  dimensions: 18 × 18 cm
+  section: South Africa (2010–2019)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Intersection I, acrylic and ink on canvas, 2011
+  width: "1200"
+  height: "1188"
+- image: images/sa_bite.jpg
+  title: The Bite I
+  title_es: The Bite I (El Mordisco I)
+  title_fr: La Morsure I
+  year: "2011"
+  medium: Ink, acrylic & pencil on acrylic sheet
+  dimensions: 75 × 60 cm
+  section: South Africa (2010–2019)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Bite I (El Mordisco I), ink, acrylic and pencil, 2011
+  width: "1200"
+  height: "913"
+- image: images/sa_forest.jpg
+  title: Forest
+  title_es: Bosque
+  title_fr: Forêt
+  year: "2017"
+  medium: Oil on canvas
+  dimensions: 36 × 45 cm
+  section: South Africa (2010–2019)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Forest, oil on canvas, 2017
+  width: "948"
+  height: "1200"
+- image: images/sa_tebogos_portrait.jpg
+  title: Portrait of Tebogo
+  title_es: Retrato de Tebogo
+  title_fr: Portrait de Tebogo
+  year: "2017"
+  medium: Pencil on paper
+  dimensions: ""
+  section: South Africa (2010–2019)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Portrait of Tebogo, pencil on paper, 2017
+  width: "720"
+  height: "960"
+- image: images/sa_shoes.jpg
+  title: Andrew's Shoes
+  title_es: Los Zapatos de Andrew
+  title_fr: Les Chaussures d'Andrew
+  year: "2011"
+  medium: Pencil on paper
+  dimensions: ""
+  section: South Africa (2010–2019)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Andrew's Shoes, pencil on paper, 2011
+  width: "1200"
+  height: "952"
+- image: images/sa_passage.jpg
+  title: Passage II
+  title_es: Passage II (Pasaje II)
+  title_fr: Passage II
+  year: "2011"
+  medium: Ink & pencil on acrylic sheet
+  dimensions: 75 × 60 cm
+  section: South Africa (2010–2019)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Passage II (Pasaje II), ink and pencil on acrylic sheet, 2011
+  width: "1200"
+  height: "917"
+- image: images/sa_wings.jpg
+  title: Two Wings
+  title_es: Dos Alas
+  title_fr: Deux Ailes
+  year: "2011"
+  medium: Pencil & acrylic on MDF board
+  dimensions: 18 × 18 cm
+  section: South Africa (2010–2019)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Two Wings, pencil and acrylic on MDF board, 2011
+  width: "1200"
+  height: "1186"
+- image: images/sa_staircase.jpg
+  title: The Staircase Dream
+  title_es: El Sueño de la Escalera
+  title_fr: Le Rêve de l'Escalier
+  year: "2011"
+  medium: Pencil & acrylic on MDF board
+  dimensions: 18 × 18 cm
+  section: South Africa (2010–2019)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Staircase Dream, pencil and acrylic on MDF board, 2011
+  width: "1197"
+  height: "1200"
+- image: images/sa_adam.jpg
+  title: Adam
+  title_es: Adán
+  title_fr: Adam
+  year: "2011"
+  medium: Oil on MDF board
+  dimensions: 18 × 18 cm
+  section: South Africa (2010–2019)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Adam, oil on MDF board, 2011
+  width: "1167"
+  height: "1200"
+- image: images/sa_eve.jpg
+  title: Eve
+  title_es: Eva
+  title_fr: Ève
+  year: "2011"
+  medium: Oil on MDF board
+  dimensions: 18 × 18 cm
+  section: South Africa (2010–2019)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Eve, oil on MDF board, 2011
+  width: "1200"
+  height: "1190"
+- image: images/sa_holding.jpg
+  title: Holding the Hole
+  title_es: Sosteniendo el Agujero
+  title_fr: Tenant le Trou
+  year: "2011"
+  medium: Oil & pencil on MDF board
+  dimensions: ""
+  section: South Africa (2010–2019)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Holding the Hole, oil and pencil on MDF board, 2011
+  width: "1200"
+  height: "1197"
+- image: images/sa_falling3.jpg
+  title: Falling III
+  title_es: Cayendo III
+  title_fr: Chute III
+  year: "2018"
+  medium: Acrylics & oil on cotton rag paper
+  dimensions: ""
+  section: South Africa (2010–2019)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Falling III, acrylics and oil on cotton rag paper, 2018
+  width: "948"
+  height: "1200"
+- image: images/sa_whistle.jpg
+  title: The Whistle
+  title_es: El Silbato
+  title_fr: Le Sifflet
+  year: "2018"
+  medium: Pencil on cotton rag paper
+  dimensions: ""
+  section: South Africa (2010–2019)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Whistle, pencil on cotton rag paper, 2018
+  width: "1200"
+  height: "814"
+- image: images/sa_winged.jpg
+  title: Winged
+  title_es: Alado
+  title_fr: Ailé
+  year: "2011"
+  medium: Pencil & acrylic on canvas board
+  dimensions: ""
+  section: South Africa (2010–2019)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Winged, pencil and acrylic on canvas board, 2011
+  width: "1200"
+  height: "619"
+- image: images/sa_face2.jpg
+  title: Face II
+  title_es: Rostro II
+  title_fr: Visage II
+  year: "2011"
+  medium: Pencil, ink & acrylic on MDF board
+  dimensions: ""
+  section: South Africa (2010–2019)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Face II, pencil, ink and acrylic on MDF board, 2011
+  width: "1200"
+  height: "1183"
+- image: images/sa_scissors1.jpg
+  title: Scissors I
+  title_es: Tijeras I
+  title_fr: Ciseaux I
+  year: "2011"
+  medium: Pencil & acrylic on MDF board
+  dimensions: ""
+  section: South Africa (2010–2019)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Scissors I, pencil and acrylic on MDF board, 2011
+  width: "1192"
+  height: "1200"
+- image: images/sa_bite2.jpg
+  title: The Bite II
+  title_es: El Mordisco II
+  title_fr: La Morsure II
+  year: "2011"
+  medium: Ink & pencil on acrylic sheet
+  dimensions: ""
+  section: South Africa (2010–2019)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Bite II, ink and pencil on acrylic sheet, 2011
+  width: "1200"
+  height: "915"
+- image: images/sa_manscissors.jpg
+  title: Man with Scissors
+  title_es: Hombre con Tijeras
+  title_fr: Homme aux Ciseaux
+  year: "2017"
+  medium: ""
+  dimensions: ""
+  section: South Africa (2010–2019)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Man with Scissors, 2017
+  width: "1047"
+  height: "1200"
+- image: images/sa_fire1.jpg
+  title: Fire I
+  title_es: Fuego I
+  title_fr: Feu I
+  year: ""
+  medium: Acrylic on canvas
+  dimensions: ""
+  section: South Africa (2010–2019)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Fire I, acrylic on canvas
+  width: "949"
+  height: "1200"
+- image: images/sa_falling.jpg
+  title: Falling
+  title_es: Cayendo
+  title_fr: Chute
+  year: "2018"
+  medium: Pencil on cotton rag paper
+  dimensions: ""
+  section: South Africa (2010–2019)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Falling, pencil on cotton rag paper, 2018
+  width: "785"
+  height: "1200"
+- image: images/sa_autumn.jpg
+  title: Autumn
+  title_es: ""
+  title_fr: Automne
+  year: ""
+  medium: ""
+  dimensions: ""
+  section: South Africa (2010–2019)
+  group: The Seasons
+  caption_note: ""
+  inquire: false
+  alt: Autumn, oil on canvas, 2017
+  width: "445"
+  height: "336"
+- image: images/sa_spring.jpg
+  title: Spring
+  title_es: ""
+  title_fr: Printemps
+  year: ""
+  medium: ""
+  dimensions: ""
+  section: South Africa (2010–2019)
+  group: The Seasons
+  caption_note: ""
+  inquire: false
+  alt: Spring, oil on canvas, 2017
+  width: "438"
+  height: "324"
+- image: images/sa_summer.jpg
+  title: Summer
+  title_es: ""
+  title_fr: Été
+  year: ""
+  medium: ""
+  dimensions: ""
+  section: South Africa (2010–2019)
+  group: The Seasons
+  caption_note: ""
+  inquire: false
+  alt: Summer, oil on canvas, 2017
+  width: "443"
+  height: "328"
+- image: images/sa_winter.jpg
+  title: Winter
+  title_es: ""
+  title_fr: Hiver
+  year: ""
+  medium: ""
+  dimensions: ""
+  section: South Africa (2010–2019)
+  group: The Seasons
+  caption_note: ""
+  inquire: false
+  alt: Winter, oil on canvas, 2017
+  width: "458"
+  height: "336"
+- image: images/sa_lion.jpg
+  title: Lion
+  title_es: ""
+  title_fr: Lion
+  year: ""
+  medium: ""
+  dimensions: ""
+  section: South Africa (2010–2019)
+  group: Animal studies
+  caption_note: ""
+  inquire: false
+  alt: Lion, animal studies, 2017
+  width: "1041"
+  height: "1200"
+- image: images/sa_lioness.jpg
+  title: Lioness
+  title_es: ""
+  title_fr: Lionne
+  year: ""
+  medium: ""
+  dimensions: ""
+  section: South Africa (2010–2019)
+  group: Animal studies
+  caption_note: ""
+  inquire: false
+  alt: Lioness, animal studies, 2017
+  width: "794"
+  height: "1200"
+- image: images/sa_rhino.jpg
+  title: Rhino
+  title_es: ""
+  title_fr: Rhinocéros
+  year: ""
+  medium: ""
+  dimensions: ""
+  section: South Africa (2010–2019)
+  group: Animal studies
+  caption_note: ""
+  inquire: false
+  alt: Rhino, animal studies, 2017
+  width: "869"
+  height: "1200"
+- image: images/sa_warthog.jpg
+  title: Warthog
+  title_es: ""
+  title_fr: Phacochère
+  year: ""
+  medium: ""
+  dimensions: ""
+  section: South Africa (2010–2019)
+  group: Animal studies
+  caption_note: ""
+  inquire: false
+  alt: Warthog, animal studies, 2017
+  width: "904"
+  height: "1200"
+- image: images/sa_owl.jpg
+  title: Owl
+  title_es: ""
+  title_fr: Hibou
+  year: ""
+  medium: ""
+  dimensions: ""
+  section: South Africa (2010–2019)
+  group: Animal studies
+  caption_note: ""
+  inquire: false
+  alt: Owl, animal studies, 2017
+  width: "912"
+  height: "1200"
+- image: images/sa_partizan.jpg
+  title: Partizan
+  title_es: Partisano
+  title_fr: ""
+  year: ""
+  medium: ""
+  dimensions: ""
+  section: South Africa (2010–2019)
+  group: Animal studies
+  caption_note: pencil on paper
+  inquire: false
+  alt: Partizan, pencil on paper, 2017
+  width: "823"
+  height: "1200"
+- image: images/colombia_1.jpg
+  title: The Dead Man
+  title_es: El Muerto
+  title_fr: Le Mort
+  year: "2003"
+  medium: Ink on acrylic sheet
+  dimensions: ""
+  section: Colombia (2000–2010)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: El Muerto, ink on acrylic sheet, 2003
+  width: "825"
+  height: "1200"
+- image: images/colombia_2.jpg
+  title: The Potato Farmer
+  title_es: El Surco de Papa (The Potato Farmer)
+  title_fr: Le Cultivateur de Pommes de Terre
+  year: "2003"
+  medium: Ink & charcoal on paper
+  dimensions: 26 × 23 cm
+  section: Colombia (2000–2010)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: El Surco de Papa (The Potato Farmer), ink and charcoal, 2003
+  width: "1028"
+  height: "1200"
+- image: images/colombia_3.jpg
+  title: The Sewing Machine
+  title_es: La Máquina de Coser
+  title_fr: La Machine à Coudre
+  year: "2002"
+  medium: Oil on eggshell paper
+  dimensions: 51 × 40 cm
+  section: Colombia (2000–2010)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Sewing Machine, oil on eggshell paper, 2002
+  width: "941"
+  height: "1200"
+- image: images/colombia_4.jpg
+  title: Portrait of My Wife
+  title_es: Retrato de mi Esposa
+  title_fr: Portrait de ma Femme
+  year: "2003"
+  medium: Ink on paper
+  dimensions: ""
+  section: Colombia (2000–2010)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Portrait of My Wife, ink on paper, 2003
+  width: "465"
+  height: "726"
+- image: images/colombia_5.jpg
+  title: Untitled I
+  title_es: Sin título I
+  title_fr: Sans titre I
+  year: "2007"
+  medium: Charcoal & graphite on cotton rag paper
+  dimensions: 75 × 60 cm
+  section: Colombia (2000–2010)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Untitled I, charcoal and graphite, 2007
+  width: "909"
+  height: "1200"
+- image: images/colombia_6.jpg
+  title: Reflections in the Mirror
+  title_es: Reflejos en el Espejo
+  title_fr: Réflexions dans le Miroir
+  year: "2003"
+  medium: Ink on paper
+  dimensions: ""
+  section: Colombia (2000–2010)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Reflections in the Mirror, ink on paper, 2003
+  width: "636"
+  height: "874"
+- image: images/colombia_7.jpg
+  title: The Husband
+  title_es: El Marido
+  title_fr: Le Mari
+  year: "2004"
+  medium: Pencil on paper
+  dimensions: 29 × 40 cm
+  section: Colombia (2000–2010)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: El Marido, pencil on paper, 2004
+  width: "886"
+  height: "1200"
+- image: images/colombia_8.jpg
+  title: The Triplets
+  title_es: Los Trillizos
+  title_fr: Les Triplés
+  year: "2006"
+  medium: Pencil on board
+  dimensions: ""
+  section: Colombia (2000–2010)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Triplets, pencil on board, 2006
+  width: "931"
+  height: "1200"
+- image: images/colombia_9.jpg
+  title: Untitled III
+  title_es: Sin título III
+  title_fr: Sans titre III
+  year: "2007"
+  medium: Charcoal & graphite on cotton rag paper
+  dimensions: 75 × 60 cm
+  section: Colombia (2000–2010)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Untitled III, charcoal and graphite, 2007
+  width: "352"
+  height: "436"
+- image: images/colombia_10.jpg
+  title: The Bridge II
+  title_es: El Puente II
+  title_fr: Le Pont II
+  year: "2009"
+  medium: Pencil on paper
+  dimensions: ""
+  section: Colombia (2000–2010)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Bridge II, pencil on paper, 2009
+  width: "1200"
+  height: "750"
+- image: images/colombia_11.jpg
+  title: Rooftops
+  title_es: Tejados
+  title_fr: Toits
+  year: "2009"
+  medium: Pastel on paper
+  dimensions: ""
+  section: Colombia (2000–2010)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Rooftops, pastel on paper, 2009
+  width: "521"
+  height: "544"
+- image: images/colombia_12.jpg
+  title: The Hidden Dog
+  title_es: El Perro Escondido
+  title_fr: Le Chien Caché
+  year: "2006"
+  medium: Pencil on board
+  dimensions: ""
+  section: Colombia (2000–2010)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Hidden Dog, pencil on board, 2006
+  width: "349"
+  height: "411"
+- image: images/colombia_13.jpg
+  title: The Meeting
+  title_es: El Encuentro
+  title_fr: La Rencontre
+  year: "2006"
+  medium: Pencil on board
+  dimensions: ""
+  section: Colombia (2000–2010)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Meeting, pencil on board, 2006
+  width: "597"
+  height: "757"
+- image: images/colombia_14.jpg
+  title: Prayer
+  title_es: Oración
+  title_fr: Prière
+  year: "2006"
+  medium: Pencil on paper
+  dimensions: ""
+  section: Colombia (2000–2010)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Prayer, pencil on paper, 2006
+  width: "606"
+  height: "805"
+- image: images/colombia_15.jpg
+  title: Cutting Her Nails
+  title_es: Cortándose las Uñas
+  title_fr: Se Coupant les Ongles
+  year: "2003"
+  medium: Ink on acrylic sheet
+  dimensions: ""
+  section: Colombia (2000–2010)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Cutting Her Nails, ink on acrylic sheet, 2003
+  width: "670"
+  height: "905"
+- image: images/colombia_16.jpg
+  title: The Chain
+  title_es: La Cadena (The Chain)
+  title_fr: La Chaîne
+  year: "2010"
+  medium: Oil on canvas
+  dimensions: ""
+  section: Colombia (2000–2010)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: La Cadena (The Chain), oil on canvas, 2010
+  width: "1027"
+  height: "1200"
+- image: images/colombia_17.jpg
+  title: The Flight I
+  title_es: El Vuelo I
+  title_fr: Le Vol I
+  year: "2006"
+  medium: Pencil on board
+  dimensions: ""
+  section: Colombia (2000–2010)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: El Vuelo I (The Flight I), pencil on board, 2006
+  width: "360"
+  height: "480"
+- image: images/colombia_18.jpg
+  title: The Flight II
+  title_es: El Vuelo II
+  title_fr: Le Vol II
+  year: "2006"
+  medium: Pencil on board
+  dimensions: ""
+  section: Colombia (2000–2010)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: El Vuelo II (The Flight II), pencil on board, 2006
+  width: "354"
+  height: "450"
+- image: images/colombia_19.jpg
+  title: Under the Shower
+  title_es: Bajo la Ducha
+  title_fr: Sous la Douche
+  year: "2006"
+  medium: Pencil on board
+  dimensions: ""
+  section: Colombia (2000–2010)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Under the Shower, pencil on board, 2006
+  width: "689"
+  height: "865"
+- image: images/colombia_20.jpg
+  title: The Zebra Crossing
+  title_es: El Paso de Cebra
+  title_fr: Le Passage Piéton
+  year: "2007"
+  medium: Pencil on paper
+  dimensions: ""
+  section: Colombia (2000–2010)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Zebra Crossing, pencil on paper, 2007
+  width: "399"
+  height: "663"
+- image: images/colombia_21.jpg
+  title: The Grave
+  title_es: La Tumba
+  title_fr: La Tombe
+  year: "2009"
+  medium: Oil on paper
+  dimensions: ""
+  section: Colombia (2000–2010)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Grave, oil on paper, 2009
+  width: "799"
+  height: "1200"
+- image: images/colombia_22.jpg
+  title: The Bridge
+  title_es: El Puente
+  title_fr: Le Pont
+  year: "2009"
+  medium: Oil on canvas
+  dimensions: ""
+  section: Colombia (2000–2010)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Bridge, oil on canvas, 2009
+  width: "792"
+  height: "534"
+- image: images/zim_1.jpg
+  title: Man with Moons
+  title_es: Hombre con Lunas
+  title_fr: Homme aux Lunes
+  year: "1991"
+  medium: Ink on cotton rag paper
+  dimensions: 35 × 60 cm
+  section: Zimbabwe (1990–2000)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Man with Moons, ink drawing, 1991
+  width: "1200"
+  height: "797"
+- image: images/zim_2.jpg
+  title: Portrait of a Lady
+  title_es: Retrato de una Dama
+  title_fr: Portrait d'une Dame
+  year: "1991"
+  medium: Pencil on paper
+  dimensions: ""
+  section: Zimbabwe (1990–2000)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Portrait of a Lady, pencil drawing, 1991
+  width: "819"
+  height: "1124"
+- image: images/zim_3.jpg
+  title: Midnight Dream
+  title_es: Sueño de Medianoche
+  title_fr: Rêve de Minuit
+  year: "1990"
+  medium: Ink on paper
+  dimensions: ""
+  section: Zimbabwe (1990–2000)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Midnight Dream, ink on paper, 1990
+  width: "462"
+  height: "350"
+- image: images/zim_4.jpg
+  title: The Thinker
+  title_es: El Pensador
+  title_fr: Le Penseur
+  year: "1996"
+  medium: Sanguine stick on paper
+  dimensions: ""
+  section: Zimbabwe (1990–2000)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Thinker, sanguine stick on paper, 1996
+  width: "397"
+  height: "443"
+- image: images/zim_5.jpg
+  title: A Portrait
+  title_es: Un Retrato
+  title_fr: Un Portrait
+  year: "1997"
+  medium: Oil on canvas
+  dimensions: ""
+  section: Zimbabwe (1990–2000)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: A Portrait, oil on canvas, 1997
+  width: "450"
+  height: "539"
+- image: images/zim_6.jpg
+  title: The Paper Hats Man
+  title_es: El Hombre de los Sombreros de Papel
+  title_fr: L'Homme aux Chapeaux de Papier
+  year: "1991"
+  medium: Pencil on paper
+  dimensions: ""
+  section: Zimbabwe (1990–2000)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Paper Hats Man, pencil on paper, 1991
+  width: "570"
+  height: "786"
+- image: images/zim_7.jpg
+  title: Words
+  title_es: Palabras
+  title_fr: Mots
+  year: "1991"
+  medium: Ink on cotton rag paper
+  dimensions: 75 × 60 cm
+  section: Zimbabwe (1990–2000)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Words, ink on cotton rag paper, 1991
+  width: "1200"
+  height: "820"
+- image: images/zim_9.jpg
+  title: Condor of the Cordillera
+  title_es: Condor de la Cordillera
+  title_fr: Condor de la Cordillère
+  year: "1995"
+  medium: Illustration
+  dimensions: ""
+  section: Zimbabwe (1990–2000)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Condor de la Cordillera, illustration, 1995
+  width: "825"
+  height: "1200"
+- image: images/zim_10.jpg
+  title: Mimes I (The Grimace Series, 1 of 4)
+  title_es: Mimos I (Serie de las Muecas, 1 de 4)
+  title_fr: Mimes I (Série des Grimaces, 1 sur 4)
+  year: "1996"
+  medium: Oil on eggshell paper
+  dimensions: ""
+  section: Zimbabwe (1990–2000)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Mimes I (The Grimace Series, 1 of 4), oil on eggshell paper, 1996
+  width: "681"
+  height: "829"
+- image: images/zim_8.jpg
+  title: The Garden
+  title_es: El Jardín
+  title_fr: Le Jardin
+  year: "1996"
+  medium: Oil on canvas board
+  dimensions: ""
+  section: Zimbabwe (1990–2000)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Garden, oil on canvas board, 1996
+  width: "787"
+  height: "892"
+- image: images/zim_11.jpg
+  title: Viola
+  title_es: Viola
+  title_fr: Viola
+  year: "1999"
+  medium: Oil on canvas
+  dimensions: ""
+  section: Zimbabwe (1990–2000)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Viola, oil on canvas, 1999
+  width: "388"
+  height: "457"
+- image: images/zim_12.jpg
+  title: Untitled (Paper Hats I)
+  title_es: Sin título (Sombreros de Papel I)
+  title_fr: Sans titre (Chapeaux de Papier I)
+  year: "1991"
+  medium: Ink on cotton rag paper
+  dimensions: 35 × 60 cm
+  section: Zimbabwe (1990–2000)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Untitled (Paper Hats I), ink drawing, 1991
+  width: "283"
+  height: "425"
+- image: images/zim_13.jpg
+  title: The Fish That Swallowed the Moon
+  title_es: El Pez que se Tragó la Luna
+  title_fr: Le Poisson Qui Avala la Lune
+  year: "1991"
+  medium: Relief & pencil on paper
+  dimensions: ""
+  section: Zimbabwe (1990–2000)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Fish That Swallowed the Moon, relief and pencil on paper, 1991
+  width: "429"
+  height: "345"
+- image: images/zim_14.jpg
+  title: Iodine Deficiency
+  title_es: Deficiencia de Yodo
+  title_fr: Carence en Iode
+  year: "1998"
+  medium: Illustration
+  dimensions: ""
+  section: Zimbabwe (1990–2000)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Iodine Deficiency, illustration, 1998
+  width: "701"
+  height: "990"
+- image: images/zim_15.jpg
+  title: Cezanne's Marble Clock
+  title_es: El Reloj de Mármol de Cézanne
+  title_fr: L'Horloge en Marbre de Cézanne
+  year: "1997"
+  medium: Oil on eggshell paper
+  dimensions: ""
+  section: Zimbabwe (1990–2000)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Cezanne's Marble Clock, oil on eggshell paper, 1997
+  width: "358"
+  height: "427"
+- image: images/zim_16.jpg
+  title: The Sword Juggler II
+  title_es: El Malabarista de Espadas II
+  title_fr: Le Jongleur d'Épées II
+  year: "1998"
+  medium: Sanguine stick on paper
+  dimensions: The Circus Series
+  section: Zimbabwe (1990–2000)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Sword Juggler II, Circus Series, sanguine stick on paper, 1998
+  width: "425"
+  height: "520"
+- image: images/zim_17.jpg
+  title: The Artist's Hand
+  title_es: La Mano del Artista
+  title_fr: La Main de l'Artiste
+  year: "1991"
+  medium: Pencil & watercolour on paper
+  dimensions: ""
+  section: Zimbabwe (1990–2000)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Artist's Hand, pencil and watercolour on paper, 1991
+  width: "584"
+  height: "793"
+- image: images/zim_18.jpg
+  title: Peering In
+  title_es: Asomándose
+  title_fr: Regard Furtif
+  year: "1992"
+  medium: Pencil on paper
+  dimensions: ""
+  section: Zimbabwe (1990–2000)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Peering In, pencil on paper, 1992
+  width: "648"
+  height: "746"
+- image: images/zim_19.jpg
+  title: Mimes II (The Grimace Series, 2 of 4)
+  title_es: Mimos II (Serie de las Muecas, 2 de 4)
+  title_fr: Mimes II (Série des Grimaces, 2 sur 4)
+  year: "1996"
+  medium: Oil on eggshell paper
+  dimensions: ""
+  section: Zimbabwe (1990–2000)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Mimes II (The Grimace Series, 2 of 4), oil on eggshell paper, 1996
+  width: "524"
+  height: "638"
+- image: images/zim_20.jpg
+  title: The Last Breath II
+  title_es: El Último Suspiro II
+  title_fr: Le Dernier Souffle II
+  year: "1997"
+  medium: Oil on eggshell paper
+  dimensions: ""
+  section: Zimbabwe (1990–2000)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Last Breath II, oil on eggshell paper, 1997
+  width: "273"
+  height: "335"
+- image: images/zim_21.jpg
+  title: The Sword Juggler
+  title_es: El Malabarista de Espadas
+  title_fr: Le Jongleur d'Épées
+  year: "1998"
+  medium: Sanguine stick on paper
+  dimensions: The Circus Series
+  section: Zimbabwe (1990–2000)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Sword Juggler, Circus Series, sanguine stick on paper, 1998
+  width: "973"
+  height: "1200"
+- image: images/zim_22.jpg
+  title: The Comedian
+  title_es: El Comediante
+  title_fr: Le Comédien
+  year: 1999–2000
+  medium: Oil on canvas
+  dimensions: ""
+  section: Zimbabwe (1990–2000)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Comedian, oil on canvas, 1999-2000
+  width: "369"
+  height: "436"
+- image: images/inbetween_1.jpg
+  title: The Illusionist
+  title_es: El Ilusionista
+  title_fr: L'Illusionniste
+  year: "1983"
+  medium: Ink on paper
+  dimensions: ""
+  section: In between (1980–1990)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Illusionist, ink on paper, 1983
+  width: "917"
+  height: "1200"
+- image: images/inbetween_2.jpg
+  title: Scarecrow
+  title_es: Espantapájaros
+  title_fr: L'Épouvantail
+  year: "1988"
+  medium: Watercolour on cotton rag paper
+  dimensions: 72 × 53 cm
+  section: In between (1980–1990)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Scarecrow, watercolour, 1988
+  width: "1200"
+  height: "890"
+- image: images/inbetween_4.jpg
+  title: The Scissors
+  title_es: Las Tijeras
+  title_fr: Les Ciseaux
+  year: "1988"
+  medium: Watercolour on cotton rag paper
+  dimensions: 53 × 38 cm
+  section: In between (1980–1990)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Scissors, watercolour, 1988
+  width: "1200"
+  height: "857"
+- image: images/inbetween_3.jpg
+  title: The Boat
+  title_es: El Bote
+  title_fr: Le Bateau
+  year: "1989"
+  medium: Watercolour on cotton rag paper
+  dimensions: 53 × 38 cm
+  section: In between (1980–1990)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Boat, watercolour, 1989
+  width: "1200"
+  height: "827"
+- image: images/inbetween_5.jpg
+  title: Bedroom Scenes
+  title_es: Escenas de Dormitorio
+  title_fr: Scènes de Chambre
+  year: "1989"
+  medium: Ink on paper
+  dimensions: 38 × 31 cm
+  section: In between (1980–1990)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Escenas de Dormitorio, ink on paper, 1989
+  width: "1200"
+  height: "992"
+- image: images/inbetween_6.jpg
+  title: The Crow
+  title_es: El Cuervo
+  title_fr: Le Corbeau
+  year: "1998"
+  medium: Gouache on paper
+  dimensions: 72 × 53.5 cm
+  section: In between (1980–1990)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Crow, gouache on paper, 1998
+  width: "1200"
+  height: "993"
+- image: images/inbetween_7.jpg
+  title: Untitled
+  title_es: Sin título
+  title_fr: Sans titre
+  year: "1998"
+  medium: Pastel on cotton rag paper
+  dimensions: 37 × 52 cm
+  section: In between (1980–1990)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Untitled, pastel on paper, 1998
+  width: "1200"
+  height: "956"
+- image: images/bulgaria_1.jpg
+  title: The Newborn (With Heavy Contemplations)
+  title_es: El Nacido (Con Pesadas Contemplaciones)
+  title_fr: Le Nouveau-né (Avec de Lourdes Contemplations)
+  year: "1975"
+  medium: Ink on cotton rag paper
+  dimensions: 66 × 52 cm
+  section: Bulgaria (1975–1980)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: El Nacido (With Heavy Contemplations), ink drawing, 1975
+  width: "1200"
+  height: "936"
+- image: images/bulgaria_2.jpg
+  title: Untitled (Detail)
+  title_es: Sin título (Detalle)
+  title_fr: Sans titre (Détail)
+  year: "1975"
+  medium: Ink on cotton rag paper
+  dimensions: 75 × 60 cm
+  section: Bulgaria (1975–1980)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Untitled (Detail), ink drawing, 1975
+  width: "1200"
+  height: "797"
+- image: images/bulgaria_3.jpg
+  title: The Passenger
+  title_es: El Pasajero
+  title_fr: Le Passager
+  year: 1975–1980
+  medium: 70 × 56 cm
+  dimensions: ""
+  section: Bulgaria (1975–1980)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: El Pasajero, drawing, 1975-1980
+  width: "1200"
+  height: "926"
+- image: images/bulgaria_4.jpg
+  title: The Railway Worker
+  title_es: El Ferroviario
+  title_fr: Le Cheminot
+  year: "1975"
+  medium: Ink on paper
+  dimensions: 75 × 60 cm
+  section: Bulgaria (1975–1980)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: The Railway Worker, ink on paper, 1975
+  width: "1200"
+  height: "990"
+- image: images/bulgaria_5.jpg
+  title: Untitled
+  title_es: Sin título
+  title_fr: Sans titre
+  year: "1975"
+  medium: Ink on cotton rag paper
+  dimensions: 75 × 60 cm
+  section: Bulgaria (1975–1980)
+  group: ""
+  caption_note: ""
+  inquire: false
+  alt: Untitled, ink drawing, 1975
+  width: "797"
+  height: "1200"
