@@ -1092,10 +1092,18 @@
   section: Bulgaria (2024–2026)
   inquire: true
 - image: images/IMG_5863 (2).JPG
-  title: Face
-  title_es: Rostro
+  title: Atomic Face (Front View)
+  title_es: Rostro Atomico
   year: "1985"
   medium: Bronze Cast
+  dimensions: 40 x 30 x 15 cm
+  section: In between (1980–1990)
+  inquire: false
+- image: images/Face - semi turned.PNG
+  title: Atomic Face (3/4 View)
+  title_es: Rostro Atomico (Recurso 3/4)
+  year: "1985"
+  medium: "Bronze Cast "
   dimensions: 40 x 30 x 15 cm
   section: In between (1980–1990)
   inquire: false
